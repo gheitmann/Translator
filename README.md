@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/Translator-1.0.0.999.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/Translator-1.0.1.0.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -28,3 +28,8 @@ msbuild Translator/Translator.csproj /t:Rebuild /p:Configuration=Release /p:Plat
 * package validated structurally and installed headless via MpeCore
 
 Origin and licence: see `NOTICE.md`.
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.

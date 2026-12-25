@@ -1,0 +1,22 @@
+{
+  "name": "Translator",
+  "id": "d2e3f4a5-b6c7-4d8e-9f9a-0b1c2d3e4f5a",
+  "version": [
+    1,
+    0,
+    1,
+    0
+  ],
+  "author": "gheitmann",
+  "homepage": "",
+  "forum_page": "",
+  "description": "Translator plugin for MediaPortal 1.39.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{8cb93762-8d75-43dc-85e8-cf8f28bdad6b}-Translator.dll",
+      "dest": "%Base%\\plugins\\Windows\\Translator.dll",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}
